@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/bulletin/static/js/main.2fbe58ff.js",
+    "index.html": "/bulletin/index.html",
+    "main.2fbe58ff.js.map": "/bulletin/static/js/main.2fbe58ff.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.2fbe58ff.js"
+  ]
+}
